@@ -2,7 +2,11 @@
 
 ## Data Analyst | Business Intelligence | Supply Chain Analytics
 
-I turn operational data from manufacturing, inventory, and supply chain processes into decisions. My background combines warehouse and inventory operations, SAP ERP, Lean continuous improvement, and data analytics with Power BI, SQL, Python, and Excel.
+I turn operational data from manufacturing, inventory, and supply chain processes into decisions. With 5+ years leading inventory operations in regulated manufacturing, I combine SAP ERP (MM, WM/EWM, PP), Business Intelligence, automation, and Lean continuous improvement to improve productivity, inventory accuracy, traceability, and operational visibility.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Félix_Lira-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felixls) [![GitHub](https://img.shields.io/badge/GitHub-FALS96-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FALS96)
+
+Certifications, education, and full professional history: [LinkedIn](https://www.linkedin.com/in/felixls)
 
 > **Operational experience + data analytics:** I connect what happens on the floor with reliable data, dashboards, and automation that improve performance.
 
@@ -19,16 +23,12 @@ Power BI dashboard and Python automation for warehouse productivity and inventor
 
 ## Core stack
 
-- **Business Intelligence:** Power BI, DAX, Power Query, dashboard design, KPI development
-- **Data analysis:** SQL, Python, Pandas, NumPy, Excel, data modeling
-- **Operations systems:** SAP ERP, inventory analysis, supply chain analytics
-- **Continuous improvement:** Lean Manufacturing, Kaizen, DMAIC, root cause analysis
-
-## Certifications and training
-
-- Google Data Analytics Professional Certificate
-- Lean Manufacturing Green Belt and Yellow Belt
-- Leadership training
+- **Business Intelligence & dashboards:** Power BI, DAX, Power Query, Power Automate, KPI development, executive/operational dashboards, data modeling, dashboard design
+- **Data analysis & automation:** ANSI SQL, Python, Pandas, NumPy, Excel, Excel VBA, OpenPyXL, reporting automation, Zebra scanner automation
+- **ERP & supply chain systems:** SAP ERP MM, WM/EWM, PP; inventory control, BOM analysis, ABC/XYZ analysis, bin min/max design, FIFO/FEFO, Kanban, replenishment strategies, supplier/planning collaboration
+- **Operations analytics:** inventory accuracy, productivity KPIs, throughput, cycle-time reduction, traceability, capacity and bottleneck analysis
+- **Lean & quality:** Lean Manufacturing Green Belt, Kaizen, DMAIC, PDCA, RCA, SOP standardization, CAPA closure, ISO 13485, FDA standards, GMP, external audit preparation
+- **Leadership:** multi-warehouse operations, teams up to 100 people across four shifts, training/coaching, operational excellence
 
 ## Current focus
 
