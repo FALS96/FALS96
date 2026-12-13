@@ -10,16 +10,14 @@ Certifications, education, and full professional history: [LinkedIn](https://www
 
 > **From operations to data:** I connect real business processes with reliable data pipelines, dashboards, and automation that improve performance.
 
-## Featured project
+## Projects
 
-### [Warehouse and Inventory Analytics](https://github.com/FALS96/Warehouse-and-Inventory-Managment)
+| Project | Focus | Highlights |
+|---|---|---|
+| [Warehouse and Inventory Analytics](https://github.com/FALS96/Warehouse-and-Inventory-Managment) | Power BI, SAP ERP, Python automation, inventory KPIs | +50% picking throughput (120 to 180 orders), picking time reduced from 3 to 1 minute per order, real-time operational visibility |
+| [Data Analytics Learning Lab](https://github.com/FALS96/Programming) | Python, SQL, Excel, Power BI foundations, automation | Technical notes, exercises, and reference material for data analysis, Business Intelligence, and continuous improvement |
 
-Power BI dashboard and Python automation for warehouse productivity and inventory visibility, built from SAP operational data.
-
-- **+50% picking throughput:** from 120 to 180 orders
-- **Picking time reduced from 3 minutes to 1 minute per order** (approx. 66.7% improvement)
-- **+60 additional orders per day** with the same team, through earlier bottleneck detection
-- Centralized KPIs by hour, user, product, and shift for faster operational decisions
+More projects in Data Analytics, Business Intelligence, and Data Engineering are in progress.
 
 ## Core stack
 
