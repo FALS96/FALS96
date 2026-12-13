@@ -2,13 +2,13 @@
 
 ## Data Analyst | Business Intelligence | Supply Chain Analytics
 
-I turn operational data from manufacturing, inventory, and supply chain processes into decisions. With 5+ years leading inventory operations in regulated manufacturing, I combine SAP ERP (MM, WM/EWM, PP), Business Intelligence, automation, and Lean continuous improvement to improve productivity, inventory accuracy, traceability, and operational visibility.
+I build data solutions that turn operational data into decisions. With 5+ years in regulated manufacturing and supply chain environments, I combine Data Analytics, Business Intelligence, and Data Engineering foundations with SAP ERP (MM, WM/EWM, PP), SQL, Python, Power BI, automation, and Lean continuous improvement to improve productivity, inventory accuracy, traceability, and operational visibility.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Félix_Lira-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felixls) [![GitHub](https://img.shields.io/badge/GitHub-FALS96-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FALS96)
 
 Certifications, education, and full professional history: [LinkedIn](https://www.linkedin.com/in/felixls)
 
-> **Operational experience + data analytics:** I connect what happens on the floor with reliable data, dashboards, and automation that improve performance.
+> **From operations to data:** I connect real business processes with reliable data pipelines, dashboards, and automation that improve performance.
 
 ## Featured project
 
@@ -32,7 +32,7 @@ Power BI dashboard and Python automation for warehouse productivity and inventor
 
 ## Current focus
 
-Data Analyst, Business Intelligence, Data Engineering foundations, and analytical Supply Chain roles in **Tijuana, Baja California, Mexico**.
+Data Analyst, Business Intelligence, Data Engineering, and analytical Supply Chain roles in **Tijuana, Baja California, Mexico**, as well as **remote opportunities**.
 
 ---
 
